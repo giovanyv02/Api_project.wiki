@@ -23,17 +23,17 @@ nope
 9) Was there a moment that you wanted to give up, but you pushed through? How did
   you keep yourself going?
 I never wanted to give up but I had some frustrations because I couldn't get my site to deploy. I wanted to restart everything, but I ask Mr. Franco for help and he did.   
-10) Is there something that you're excited about working on more in the future?
+- Is there something that you're excited about working on more in the future?
 I'm excited about learning react so I can put everything together
-11) What did you learn about backend development?
+- What did you learn about backend development?
 second week of mod 3 we did some backend, I didn't like it. but now I think backend is fun and it's less complicated than I thought.
-12) What parts of backend development are a good fit with your interests and goals? What parts are not?
+- What parts of backend development are a good fit with your interests and goals? What parts are not?
 fit interest? everything that I learned during the past 4 weeks
-13) If you were given a similar project to do now, do you think you could do it
+- If you were given a similar project to do now, do you think you could do it
   independently without an instructor? If not, how can you approach the next
   project with that in mind as one of your project completion goals?
 yes, I think so.
-14) What other features can you add to your project?
+- What other features can you add to your project?
 see how many times your place has been booked over a certain period of time. 
 - Is there any advice you could give to another developer looking to do the same
   thing as you?
