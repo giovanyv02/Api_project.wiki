@@ -37,4 +37,5 @@ yes, I think so.
 see how many times your place has been booked over a certain period of time. 
 - Is there any advice you could give to another developer looking to do the same
   thing as you?
+
 a) don't overthink, b) ask great question
