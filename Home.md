@@ -1,10 +1,13 @@
 Welcome to the Api_project wiki!
- 1)Was there something that you really struggled with and had to come up with a
+ -Was there something that you really struggled with and had to come up with a
   creative solution for?
+
 Yes, to calculate if a day is before another date. 
-2) Is there any code logic or syntax that you're proud of? Is there any code that works, but you think could use improvement? Explain why.
+- Is there any code logic or syntax that you're proud of? Is there any code that works, but you think could use improvement? Explain why.
+
 proud of? I guess the whole thing. improvement? again, the whole thing
-3)Is there any section of code that you think is particularly clean/maintainable?
+-Is there any section of code that you think is particularly clean/maintainable?
+
 No, I think all my codes can use some improvements
 3) Was there anything you did to make the code DRYer?
 I was a little stressed because I wanted everything to work, my priority was to get them to pass/work. My next step will definitely be to make them dry 
